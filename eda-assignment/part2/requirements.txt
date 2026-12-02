@@ -1,0 +1,5 @@
+# Install in a SEPARATE environment from Part 1.
+ai-data-science-team
+langchain-google-genai
+langchain-ollama
+jupyter

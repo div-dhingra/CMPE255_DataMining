@@ -1,0 +1,12 @@
+# Install in a fresh environment for Part 1. Python 3.12 recommended.
+# Upstream AutoViML compatibility constraints; not live-validated here.
+numpy<2
+pandas>=2.0,<3
+scipy==1.11.4
+scikit-learn==1.5.2
+xgboost==1.7.6
+matplotlib>3.7.4
+seaborn
+autoviml
+autoviz
+jupyter

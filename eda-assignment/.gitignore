@@ -1,0 +1,7 @@
+.env
+.env.*
+.ipynb_checkpoints/
+__pycache__/
+*.key
+AB_NYC_2019.csv
+PRSA_data_2010.1.1-2014.12.31.csv
