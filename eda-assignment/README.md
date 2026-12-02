@@ -6,8 +6,8 @@ This project compares conventional data science workflows and agent-driven explo
 
 ## Video walkthroughs (replace placeholders before submission)
 
-- Part 1 — Tabular and time-series EDA, preprocessing and AutoML: **ADD_YOUTUBE_URL_PART_1**
-- Part 2 — Agentic EDA and user journey: **ADD_YOUTUBE_URL_PART_2**
+- Part 1 — Tabular and time-series EDA, preprocessing and AutoML: [https://studio.youtube.com/channel/UC67YHa8-RcT-N9Nn_2RBG4Q](https://youtu.be/kYB9RURvJHs)
+- Part 2 — Agentic EDA and user journey: [https://youtu.be/rc6FjIHMxYY](https://youtu.be/rc6FjIHMxYY)
 
 ## Repository map
 
@@ -16,9 +16,6 @@ This project compares conventional data science workflows and agent-driven explo
 | [part1/tabular_airbnb.ipynb](part1/tabular_airbnb.ipynb) | NYC listing price analysis and regression |
 | [part1/timeseries_air_quality.ipynb](part1/timeseries_air_quality.ipynb) | Beijing hourly PM2.5 analysis and one-hour-ahead forecasting |
 | [part2/agentic_eda.ipynb](part2/agentic_eda.ipynb) | AI Data Science Team EDA Tools Agent |
-| [VIDEO_WALKTHROUGH.md](VIDEO_WALKTHROUGH.md) | Recording scripts and visual demonstration cues |
-| [RUN_GUIDE.md](RUN_GUIDE.md) | Execution, free API setup and submission checklist |
-| [visualizations/](visualizations/) | Destination for generated figures (optional; notebook outputs required) |
 
 ## Datasets
 
