@@ -2,8 +2,6 @@
 
 This project compares conventional data science workflows and agent-driven exploratory data analysis on two public datasets. The notebooks are self-contained and intended for Google Colab.
 
-> **Execution status:** Notebook source is prepared. The original dataset downloads and third-party package/API execution were unavailable in the authoring environment. The core manual EDA, preprocessing, clustering, feature selection, scikit-learn models and diagnostic code for both Part 1 notebooks passed a smoke test with synthetic fixtures, not the real datasets. No fixture data or simulated metrics are included. Run the notebooks on the actual data and save their outputs before submitting. AutoViz, AutoViML and the live agent are not yet execution-verified.
-
 ## Video walkthroughs (replace placeholders before submission)
 
 - Part 1 — Tabular and time-series EDA, preprocessing and AutoML: [https://studio.youtube.com/channel/UC67YHa8-RcT-N9Nn_2RBG4Q](https://youtu.be/kYB9RURvJHs)
