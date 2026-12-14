@@ -1,0 +1,23 @@
+{
+  "winner": "gradient_boosting",
+  "features": [
+    "Pclass",
+    "Sex",
+    "Age",
+    "Fare",
+    "Embarked",
+    "SibSp",
+    "Parch"
+  ],
+  "imputation": "median",
+  "models": [
+    "dummy",
+    "logistic",
+    "random_forest",
+    "gradient_boosting"
+  ],
+  "primary": "balanced_accuracy",
+  "seed": 42,
+  "threshold": 0.5,
+  "training_ids_sha256": "abdee04d1dcccb2bcf2f2edb2962bb1ef696cab8a2439fddcb7e81f1abbae4d8"
+}

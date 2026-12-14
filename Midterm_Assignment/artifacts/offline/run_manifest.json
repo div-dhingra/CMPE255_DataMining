@@ -1,0 +1,43 @@
+{
+  "full_rows": 891,
+  "development_rows": 712,
+  "reserved_outer_rows": 179,
+  "train_rows": 569,
+  "evaluation_rows": 143,
+  "development_ids_sha256": "73d755f3c050d66ed5cbe3e95797f99af4a9dd81e5d25e50ffbc9d1213d05204",
+  "outer_ids_sha256": "1a111a0dee4c83f7b57f4a2bbebaebe2773fa2479abe9c3b15c24d29d44fdd8f",
+  "train_ids_sha256": "abdee04d1dcccb2bcf2f2edb2962bb1ef696cab8a2439fddcb7e81f1abbae4d8",
+  "evaluation_ids_sha256": "7cbb951ca102c4e5e0742c324b4b63a1f371affeec1d38d86a5f387139d7f2d8",
+  "outer_seed": 42,
+  "inner_seed": 73,
+  "dataset_sha256": "7d118fef8b6ccf7f81111877bc388536f7b1e498a655e3d649d19aaa010e9f6f",
+  "winner": "gradient_boosting",
+  "features": [
+    "Pclass",
+    "Sex",
+    "Age",
+    "Fare",
+    "Embarked",
+    "SibSp",
+    "Parch"
+  ],
+  "imputation": "median",
+  "models": [
+    "dummy",
+    "logistic",
+    "random_forest",
+    "gradient_boosting"
+  ],
+  "primary": "balanced_accuracy",
+  "seed": 42,
+  "threshold": 0.5,
+  "training_ids_sha256": "abdee04d1dcccb2bcf2f2edb2962bb1ef696cab8a2439fddcb7e81f1abbae4d8",
+  "mode": "offline",
+  "evaluation_scope": "Offline deterministic smoke run on an inner development split; final holdout untouched; no Gemini API calls.",
+  "gemini_model": null,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.8.0",
+  "matplotlib": "3.10.8"
+}
