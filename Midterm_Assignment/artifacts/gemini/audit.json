@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "disjoint_ids": true,
+    "feature_allowlist": true,
+    "pipeline_fold_local": true,
+    "dummy_included": true,
+    "multiple_metrics": true,
+    "cv_winner_fixed": true,
+    "fixed_stratified_cv": true
+  },
+  "all_passed": true,
+  "known_limitations": [
+    "row-level split may share family/ticket groups",
+    "feature allowlist is not proof of absence of every proxy"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "selected": {
+    "model": "random_forest",
+    "metrics": {
+      "accuracy": 0.7988826815642458,
+      "balanced_accuracy": 0.7553359683794466,
+      "precision": 0.8666666666666667,
+      "recall": 0.5652173913043478,
+      "f1": 0.6842105263157895,
+      "roc_auc": 0.8385375494071146,
+      "average_precision": 0.8189143289383677
+    },
+    "confusion_matrix": [
+      [
+        104,
+        6
+      ],
+      [
+        30,
+        39
+      ]
+    ]
+  },
+  "baseline": {
+    "model": "dummy",
+    "metrics": {
+      "accuracy": 0.6145251396648045,
+      "balanced_accuracy": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "average_precision": 0.3854748603351955
+    },
+    "confusion_matrix": [
+      [
+        110,
+        0
+      ],
+      [
+        69,
+        0
+      ]
+    ]
+  }
+}
