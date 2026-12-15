@@ -8,6 +8,8 @@ Build an end-to-end binary classification system that uses independently prompte
 
 **Execution status:** `artifacts/offline/` contains a real, reproducible scikit-learn experiment using deterministic reference decisions (not Gemini). The real Gemini mode is implemented but requires a local API key and has not been executed in the supplied environment. The final outer holdout was not scored in the offline run. Run the Gemini mode before submitting and include `artifacts/gemini/` in the repository. Do not describe the offline run as an LLM experiment.
 
+## Walkthrough Video: https://youtu.be/urQ2Y7_KPvI
+
 ## Architecture
 
 ```mermaid
